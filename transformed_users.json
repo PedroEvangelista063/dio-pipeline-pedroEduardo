@@ -1,0 +1,52 @@
+[
+  {
+    "UserID": 1,
+    "Name": "Alice",
+    "news": [
+      {
+        "icon": "https://example.com/icons/motivation.svg",
+        "description": "Acredite no seu potencial, Alice! Grandes realiza\u00e7\u00f5es come\u00e7am com pequenos passos."
+      }
+    ]
+  },
+  {
+    "UserID": 2,
+    "Name": "Bob",
+    "news": [
+      {
+        "icon": "https://example.com/icons/motivation.svg",
+        "description": "Orgulho do seu compromisso com os estudos, Bob! Voc\u00ea inspira os outros."
+      }
+    ]
+  },
+  {
+    "UserID": 3,
+    "Name": "Charlie",
+    "news": [
+      {
+        "icon": "https://example.com/icons/motivation.svg",
+        "description": "Continue estudando com dedica\u00e7\u00e3o, Charlie! Seu esfor\u00e7o vai te levar longe."
+      }
+    ]
+  },
+  {
+    "UserID": 4,
+    "Name": "Dave",
+    "news": [
+      {
+        "icon": "https://example.com/icons/motivation.svg",
+        "description": "Sonhe alto e estude com paix\u00e3o, Dave. O sucesso \u00e9 inevit\u00e1vel."
+      }
+    ]
+  },
+  {
+    "UserID": 5,
+    "Name": "Eve",
+    "news": [
+      {
+        "icon": "https://example.com/icons/motivation.svg",
+        "description": "Estudar abre portas incr\u00edveis, Eve. Seu futuro brilhante te espera."
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "UserID": 1,
+  "Name": "Alice",
+  "news": [
+    {
+      "icon": "https://example.com/icons/motivation.svg",
+      "description": "Acredite no seu potencial, Alice! Grandes realiza\u00e7\u00f5es come\u00e7am com pequenos passos."
+    }
+  ]
+}

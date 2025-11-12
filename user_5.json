@@ -1,0 +1,10 @@
+{
+  "UserID": 5,
+  "Name": "Eve",
+  "news": [
+    {
+      "icon": "https://example.com/icons/motivation.svg",
+      "description": "Estudar abre portas incr\u00edveis, Eve. Seu futuro brilhante te espera."
+    }
+  ]
+}

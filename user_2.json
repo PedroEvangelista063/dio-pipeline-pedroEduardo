@@ -1,0 +1,10 @@
+{
+  "UserID": 2,
+  "Name": "Bob",
+  "news": [
+    {
+      "icon": "https://example.com/icons/motivation.svg",
+      "description": "Orgulho do seu compromisso com os estudos, Bob! Voc\u00ea inspira os outros."
+    }
+  ]
+}
